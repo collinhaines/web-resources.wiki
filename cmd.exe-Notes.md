@@ -1,5 +1,3 @@
-# cmd.exe Notes
-
 ## Windows
 #### Clear Screen
     cls
